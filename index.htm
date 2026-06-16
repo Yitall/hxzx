@@ -1,0 +1,856 @@
+<html xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns="http://www.w3.org/TR/REC-html40">
+
+<head><script language="JavaScript">
+<!--
+function FP_swapImg() {//v1.0
+ var doc=document,args=arguments,elm,n; doc.$imgSwaps=new Array(); for(n=2; n<args.length;
+ n+=2) { elm=FP_getObjectByID(args[n]); if(elm) { doc.$imgSwaps[doc.$imgSwaps.length]=elm;
+ elm.$src=elm.src; elm.src=args[n+1]; } }
+}
+
+function FP_preloadImgs() {//v1.0
+ var d=document,a=arguments; if(!d.FP_imgs) d.FP_imgs=new Array();
+ for(var i=0; i<a.length; i++) { d.FP_imgs[i]=new Image; d.FP_imgs[i].src=a[i]; }
+}
+
+function FP_getObjectByID(id,o) {//v1.0
+ var c,el,els,f,m,n; if(!o)o=document; if(o.getElementById) el=o.getElementById(id);
+ else if(o.layers) c=o.layers; else if(o.all) el=o.all[id]; if(el) return el;
+ if(o.id==id || o.name==id) return o; if(o.childNodes) c=o.childNodes; if(c)
+ for(n=0; n<c.length; n++) { el=FP_getObjectByID(id,c[n]); if(el) return el; }
+ f=o.forms; if(f) for(n=0; n<f.length; n++) { els=f[n].elements;
+ for(m=0; m<els.length; m++){ el=FP_getObjectByID(id,els[n]); if(el) return el; } }
+ return null;
+}
+// -->
+</script>
+<base target="_blank">
+</head>
+<script language="javascript">
+var msg="衷心期待着你对本网站的宝贵意见,联系人:林坚逢,联系方式:QQ:81090789,邮箱 linjianfeng1984@163.com";
+var interval=100;
+var spacelen=120;
+var space10=" ";
+var seq=0;
+function Scroll( ){
+len=msg.length;
+window.status =msg.substring(0,seq+1);
+seq++;
+if(seq>=len){
+seq=spacelen;
+window.setTimeout("Scroll2( );",interval);
+}
+else
+window.setTimeout ("Scroll( );",interval);
+}
+function Scroll2( ){
+var out="";
+for(i=1;i<=spacelen/space10.length;i++)out+=
+space10;
+out=out+msg;
+len=out.length;
+window.status=out.substring(seq,len);
+seq++;
+if(seq>=len){seq=0;};
+window.setTimeout("Scroll2( );",interval);
+}
+Scroll( );
+</script>
+
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+
+<title>主页</title>
+<script>
+/*
+Scrolling Image Map/Text Link Tooltip Script- 
+Special Thanks to: Rob(http://rob.yeah.net)
+Miss Ann(http://annworld.126.com)
+*/
+
+if (!document.layers&&!document.all)
+event="test"
+function showtip2(current,e,text){
+
+if (document.all&&document.readyState=="complete"){
+document.all.tooltip2.innerHTML='<marquee style="border:1px solid black">'+text+'</marquee>'
+document.all.tooltip2.style.pixelLeft=event.clientX+document.body.scrollLeft+10
+document.all.tooltip2.style.pixelTop=event.clientY+document.body.scrollTop+10
+document.all.tooltip2.style.visibility="visible"
+}
+
+else if (document.layers){
+document.tooltip2.document.nstip.document.write('<b>'+text+'</b>')
+document.tooltip2.document.nstip.document.close()
+document.tooltip2.document.nstip.left=0
+currentscroll=setInterval("scrolltip()",100)
+document.tooltip2.left=e.pageX+10
+document.tooltip2.top=e.pageY+10
+document.tooltip2.visibility="show"
+}
+}
+function hidetip2(){
+if (document.all)
+document.all.tooltip2.style.visibility="hidden"
+else if (document.layers){
+clearInterval(currentscroll)
+document.tooltip2.visibility="hidden"
+}
+}
+
+function scrolltip(){
+if (document.tooltip2.document.nstip.left>=-document.tooltip2.document.nstip.document.width)
+document.tooltip2.document.nstip.left-=5
+else
+document.tooltip2.document.nstip.left=150
+}
+</script>
+<script LANGUAGE="JavaScript">
+function YY_Layerfx(yyleft,yytop,yyfnx,yyfny,yydiv,yybilder,yyloop,yyto,yycnt,yystep) { //v1.2
+//copyright (c)1999 Yaromat, Jaro von Flocken
+if ((document.layers)||(document.all)){
+with (Math) {yynextx= eval(yyfnx)}
+with (Math) {yynexty= eval(yyfny)}
+yycnt=(yyloop && yycnt>=yystep*yybilder)?0:yycnt+yystep;
+if (document.layers){
+eval(yydiv+".top="+(yynexty+yytop))
+eval(yydiv+".left="+(yynextx+yyleft))
+}
+if (document.all){
+eval("yydiv=yydiv.replace(/.layers/gi, '.all')");
+eval(yydiv+".style.pixelTop="+(yynexty+yytop));
+eval(yydiv+".style.pixelLeft="+(yynextx+yyleft));
+}
+argStr='YY_Layerfx('+yyleft+','+yytop+',"'+yyfnx+'","'+yyfny+'","'+yydiv+'",'+yybilder+','+yyloop+','+yyto+','+yycnt+','+yystep+')';
+if (yycnt<=yystep*yybilder){eval(yydiv+".yyto=setTimeout(argStr,yyto)");}
+}
+
+}
+function YY_Mousetrace(evnt) { //v1.2 copyright (c)1999 Yaromat
+if (yyns4)
+{if (evnt.pageX) {yy_ml=evnt.pageX; yy_mt=evnt.pageY;} }
+else{
+yy_ml=(event.clientX + document.body.scrollLeft);
+yy_mt=(event.clientY + document.body.scrollTop);
+}
+if (yy_tracescript)eval(yy_tracescript)
+}
+</script>
+<script language="JavaScript">
+function PopWin()
+{
+var PopWin = window.open("new.htm","PopWin","toolbar=no,directries=no,scrollBars=yes,height=350,width=400");
+}
+function FP_preloadImgs() {//v1.0
+ var d=document,a=arguments; if(!d.FP_imgs) d.FP_imgs=new Array();
+ for(var i=0; i<a.length; i++) { d.FP_imgs[i]=new Image; d.FP_imgs[i].src=a[i]; }
+}
+
+function FP_swapImg() {//v1.0
+ var doc=document,args=arguments,elm,n; doc.$imgSwaps=new Array(); for(n=2; n<args.length;
+ n+=2) { elm=FP_getObjectByID(args[n]); if(elm) { doc.$imgSwaps[doc.$imgSwaps.length]=elm;
+ elm.$src=elm.src; elm.src=args[n+1]; } }
+}
+
+function FP_getObjectByID(id,o) {//v1.0
+ var c,el,els,f,m,n; if(!o)o=document; if(o.getElementById) el=o.getElementById(id);
+ else if(o.layers) c=o.layers; else if(o.all) el=o.all[id]; if(el) return el;
+ if(o.id==id || o.name==id) return o; if(o.childNodes) c=o.childNodes; if(c)
+ for(n=0; n<c.length; n++) { el=FP_getObjectByID(id,c[n]); if(el) return el; }
+ f=o.forms; if(f) for(n=0; n<f.length; n++) { els=f[n].elements;
+ for(m=0; m<els.length; m++){ el=FP_getObjectByID(id,els[n]); if(el) return el; } }
+ return null;
+}
+</script>
+<style>
+<!--
+
+A:link{TEXT-DECORATION: none}
+-->
+</style>
+</head>
+
+<body text="#000000" link="#000080" vlink="#000080" onload="FP_preloadImgs(/*url*/'file:///C:/Documents%20and%20Settings/All%20Users.WINDOWS/Documents/我的网站/images/button102.jpg', /*url*/'file:///C:/Documents%20and%20Settings/All%20Users.WINDOWS/Documents/我的网站/images/button103.jpg', /*url*/'file:///C:/Documents%20and%20Settings/ll.LL-8BE0710KY34R/Local%20Settings/Temporary%20Internet%20Files/FrontPageTempDir/button12.jpg', /*url*/'file:///C:/Documents%20and%20Settings/ll.LL-8BE0710KY34R/Local%20Settings/Temporary%20Internet%20Files/FrontPageTempDir/button13.jpg', /*url*/'file:///C:/Documents%20and%20Settings/ll.LL-8BE0710KY34R/Local%20Settings/Temporary%20Internet%20Files/FrontPageTempDir/button3.jpg', /*url*/'file:///C:/Documents%20and%20Settings/ll.LL-8BE0710KY34R/Local%20Settings/Temporary%20Internet%20Files/FrontPageTempDir/button4.jpg', /*url*/'file:///C:/Documents%20and%20Settings/ll.LL-8BE0710KY34R/Local%20Settings/Temporary%20Internet%20Files/FrontPageTempDir/button6.jpg', /*url*/'file:///C:/Documents%20and%20Settings/ll.LL-8BE0710KY34R/Local%20Settings/Temporary%20Internet%20Files/FrontPageTempDir/button7.jpg', /*url*/'file:///C:/Documents%20and%20Settings/All%20Users.WINDOWS/Documents/我的网站/images/button3.jpg', /*url*/'file:///C:/Documents%20and%20Settings/All%20Users.WINDOWS/Documents/我的网站/images/button4.jpg', /*url*/'file:///C:/Documents%20and%20Settings/All%20Users.WINDOWS/Documents/我的网站/images/button6.jpg', /*url*/'file:///C:/Documents%20and%20Settings/All%20Users.WINDOWS/Documents/我的网站/images/button7.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/buttonD5.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/buttonD4.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/buttonD8.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/buttonD7.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/buttonDB.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/buttonDA.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/buttonDE.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/buttonDD.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/buttonE1.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/buttonE0.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/button116.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/button115.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/button103.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/button102.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/button13.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/button12.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/buttonF7.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/buttonF6.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/buttonFA.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/buttonF9.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/buttonFD.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/buttonFC.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/button119.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/button118.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/button11D.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/button11C.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/button4.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/button3.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/button7.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/button6.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/Local%20Settings/Temporary%20Internet%20Files/FrontPageTempDir/buttonF.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/Local%20Settings/Temporary%20Internet%20Files/FrontPageTempDir/button10.jpg', /*url*/'file:///E:/河溪中学/images/buttonD8.jpg', /*url*/'file:///E:/河溪中学/images/buttonD7.jpg', /*url*/'file:///E:/河溪中学/images/buttonDB.jpg', /*url*/'file:///E:/河溪中学/images/buttonDA.jpg', /*url*/'file:///E:/河溪中学/images/buttonD5.jpg', /*url*/'file:///E:/河溪中学/images/buttonD4.jpg', /*url*/'file:///E:/河溪中学/images/buttonDE.jpg', /*url*/'file:///E:/河溪中学/images/buttonDD.jpg', /*url*/'file:///E:/河溪中学/images/buttonE1.jpg', /*url*/'file:///E:/河溪中学/images/buttonE0.jpg', /*url*/'file:///E:/河溪中学/images/button103.jpg', /*url*/'file:///E:/河溪中学/images/button102.jpg', /*url*/'file:///E:/河溪中学/images/buttonF7.jpg', /*url*/'file:///E:/河溪中学/images/buttonF6.jpg', /*url*/'file:///E:/河溪中学/images/buttonFA.jpg', /*url*/'file:///E:/河溪中学/images/buttonF9.jpg', /*url*/'file:///E:/河溪中学/images/buttonFD.jpg', /*url*/'file:///E:/河溪中学/images/buttonFC.jpg', /*url*/'file:///E:/河溪中学/images/button119.jpg', /*url*/'file:///E:/河溪中学/images/button118.jpg', /*url*/'file:///E:/河溪中学/images/button4.jpg', /*url*/'file:///E:/河溪中学/images/button3.jpg', /*url*/'file:///E:/河溪中学/images/button7.jpg', /*url*/'file:///E:/河溪中学/images/button6.jpg', /*url*/'file:///E:/河溪中学/images/button8.jpg', /*url*/'file:///E:/河溪中学/images/button9.jpg', /*url*/'file:///E:/河溪中学/images/button10.jpg', /*url*/'file:///E:/河溪中学/images/buttonF.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael.GD200036508/Local%20Settings/Temporary%20Internet%20Files/FrontPageTempDir/button18.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael.GD200036508/Local%20Settings/Temporary%20Internet%20Files/FrontPageTempDir/button19.jpg', /*url*/'file:///E:/河溪中学/images/button18.jpg', /*url*/'file:///E:/河溪中学/images/button19.jpg', /*url*/'file:///F:/河溪中学/images/button18.jpg', /*url*/'file:///F:/河溪中学/images/button19.jpg'); showimage()" background="images/back.jpg">
+<body onload="FP_preloadImgs(/*url*/'file:///C:/Documents%20and%20Settings/All%20Users.WINDOWS/Documents/我的网站/images/button102.jpg', /*url*/'file:///C:/Documents%20and%20Settings/All%20Users.WINDOWS/Documents/我的网站/images/button103.jpg', /*url*/'file:///C:/Documents%20and%20Settings/ll.LL-8BE0710KY34R/Local%20Settings/Temporary%20Internet%20Files/FrontPageTempDir/button12.jpg', /*url*/'file:///C:/Documents%20and%20Settings/ll.LL-8BE0710KY34R/Local%20Settings/Temporary%20Internet%20Files/FrontPageTempDir/button13.jpg', /*url*/'file:///C:/Documents%20and%20Settings/ll.LL-8BE0710KY34R/Local%20Settings/Temporary%20Internet%20Files/FrontPageTempDir/button3.jpg', /*url*/'file:///C:/Documents%20and%20Settings/ll.LL-8BE0710KY34R/Local%20Settings/Temporary%20Internet%20Files/FrontPageTempDir/button4.jpg', /*url*/'file:///C:/Documents%20and%20Settings/ll.LL-8BE0710KY34R/Local%20Settings/Temporary%20Internet%20Files/FrontPageTempDir/button6.jpg', /*url*/'file:///C:/Documents%20and%20Settings/ll.LL-8BE0710KY34R/Local%20Settings/Temporary%20Internet%20Files/FrontPageTempDir/button7.jpg', /*url*/'file:///C:/Documents%20and%20Settings/All%20Users.WINDOWS/Documents/我的网站/images/button3.jpg', /*url*/'file:///C:/Documents%20and%20Settings/All%20Users.WINDOWS/Documents/我的网站/images/button4.jpg', /*url*/'file:///C:/Documents%20and%20Settings/All%20Users.WINDOWS/Documents/我的网站/images/button6.jpg', /*url*/'file:///C:/Documents%20and%20Settings/All%20Users.WINDOWS/Documents/我的网站/images/button7.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/buttonD5.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/buttonD4.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/buttonD8.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/buttonD7.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/buttonDB.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/buttonDA.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/buttonDE.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/buttonDD.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/buttonE1.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/buttonE0.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/button116.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/button115.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/button103.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/button102.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/button13.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/button12.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/buttonF7.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/buttonF6.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/buttonFA.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/buttonF9.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/buttonFD.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/buttonFC.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/button119.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/button118.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/button11D.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/button11C.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/button4.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/button3.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/button7.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/My%20Documents/河溪中学/images/button6.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/Local%20Settings/Temporary%20Internet%20Files/FrontPageTempDir/buttonF.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael/Local%20Settings/Temporary%20Internet%20Files/FrontPageTempDir/button10.jpg', /*url*/'file:///E:/河溪中学/images/buttonD8.jpg', /*url*/'file:///E:/河溪中学/images/buttonD7.jpg', /*url*/'file:///E:/河溪中学/images/buttonDB.jpg', /*url*/'file:///E:/河溪中学/images/buttonDA.jpg', /*url*/'file:///E:/河溪中学/images/buttonD5.jpg', /*url*/'file:///E:/河溪中学/images/buttonD4.jpg', /*url*/'file:///E:/河溪中学/images/buttonDE.jpg', /*url*/'file:///E:/河溪中学/images/buttonDD.jpg', /*url*/'file:///E:/河溪中学/images/buttonE1.jpg', /*url*/'file:///E:/河溪中学/images/buttonE0.jpg', /*url*/'file:///E:/河溪中学/images/button103.jpg', /*url*/'file:///E:/河溪中学/images/button102.jpg', /*url*/'file:///E:/河溪中学/images/buttonF7.jpg', /*url*/'file:///E:/河溪中学/images/buttonF6.jpg', /*url*/'file:///E:/河溪中学/images/buttonFA.jpg', /*url*/'file:///E:/河溪中学/images/buttonF9.jpg', /*url*/'file:///E:/河溪中学/images/buttonFD.jpg', /*url*/'file:///E:/河溪中学/images/buttonFC.jpg', /*url*/'file:///E:/河溪中学/images/button119.jpg', /*url*/'file:///E:/河溪中学/images/button118.jpg', /*url*/'file:///E:/河溪中学/images/button4.jpg', /*url*/'file:///E:/河溪中学/images/button3.jpg', /*url*/'file:///E:/河溪中学/images/button7.jpg', /*url*/'file:///E:/河溪中学/images/button6.jpg', /*url*/'file:///E:/河溪中学/images/button8.jpg', /*url*/'file:///E:/河溪中学/images/button9.jpg', /*url*/'file:///E:/河溪中学/images/button10.jpg', /*url*/'file:///E:/河溪中学/images/buttonF.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael.GD200036508/Local%20Settings/Temporary%20Internet%20Files/FrontPageTempDir/button18.jpg', /*url*/'file:///C:/Documents%20and%20Settings/michael.GD200036508/Local%20Settings/Temporary%20Internet%20Files/FrontPageTempDir/button19.jpg', /*url*/'file:///E:/河溪中学/images/button18.jpg', /*url*/'file:///E:/河溪中学/images/button19.jpg', /*url*/'file:///F:/河溪中学/images/button18.jpg', /*url*/'file:///F:/河溪中学/images/button19.jpg'); showimage()" background="images/back.jpg">
+
+<table cellSpacing="0" cellPadding="0" width="778" border="0" id="table1" background="file:///E:/河溪中学/images/0518.jpg">
+	<tr>
+		<td width="100%" colSpan="3" style="font-size: 9pt">
+		<table width="778" border="0" id="table2">
+			<tr>
+				<td width="100%" bgColor="#cecece" height="5" style="font-size: 9pt">
+				<font color="#ffffff" style="font-size: 9pt">
+<SCRIPT language=JavaScript><!---
+today=new Date();
+var hours = today.getHours();
+var minutes = today.getMinutes();
+var seconds = today.getSeconds();
+var timeValue = "<FONT COLOR=black>" + ((hours >12) ? hours -12 :hours); timeValue += ((minutes < 10) ? "<BLINK><FONT COLOR=black>:</FONT></BLINK>0" : "<BLINK><FONT COLOR=black>:</FONT></BLINK>") + minutes+"</FONT></FONT>";
+timeValue += (hours >= 12) ? "<FONT COLOR=blue><I><B>pm</B></I></FONT>" : "<FONT COLOR=blue><B><I>am</I></B></FONT>";
+function initArray(){
+this.length=initArray.arguments.length
+for(var i=0;i<this.length;i++)
+this[i+1]=initArray.arguments[i]  }
+var d=new initArray("<font color=RED>星期日","<font color=black>星期一","<font color=black>星期二","<font color=black>星期三","<font color=black>星期四","<font color=black>星期五","<font color=GREEN>星期六"); document.write("<font color=black>",today.getYear(),"<font color=red>年","<font color=black>",today.getMonth()+1,"<font color=red>月","<font color=black>",today.getDate(),"<font color=red>日 </FONT>",d[today.getDay()+1]," ",timeValue);  //--></SCRIPT>
+								</font></font></font></font></font></font></td>
+			</tr>
+		</table>
+		</td>
+	</tr>
+	<tr>
+		<td width="100%" style="font-size: 9pt" colspan="3" height="88" background="images/0518.jpg">
+		<p align="center">&nbsp;<font color="#00FF00" face="华文彩云" size="6">汕头市潮阳区河溪中学98级初一(2)班 </font>
+		</td>
+	</tr>
+	<tr>
+		<td width="19%" style="font-size: 9pt">
+		<p align="left">　</td>
+		<td width="67%" style="font-size: 9pt">　</td>
+		<td width="14%" style="font-size: 9pt">　</td>
+	</tr>
+</table>
+<table height="22" cellSpacing="0" cellPadding="0" width="778" border="0" id="table3">
+	<tr>
+		<td width="100%" height="1" style="font-size: 9pt">
+		<div align="center">
+			<center>
+			<table style="BORDER-BOTTOM-COLOR: #3399ff; BORDER-TOP-STYLE: solid; BORDER-TOP-COLOR: #ff9966; BORDER-BOTTOM-STYLE: solid" borderColor="#ffffff" height="13" cellSpacing="0" borderColorDark="#ffffff" width="100%" borderColorLight="#ffffff" border="2" id="table4">
+				<tr>
+					<td align="middle" width="2%" height="7" style="font-size: 9pt">
+					　<a target="_top" href="new_page_2.htm"><img border="0" id="img26" src="images/buttonD6.jpg" height="20" width="100" alt="幽默大全" onmouseover="FP_swapImg(1,0,/*id*/'img26',/*url*/'images/buttonD7.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img26',/*url*/'images/buttonD6.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img26',/*url*/'images/buttonD8.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img26',/*url*/'images/buttonD7.jpg')" fp-style="fp-btn: Glow Capsule 4; fp-font; fp-proportional: 0; fp-orig: 0" fp-title="幽默大全"></a><a target="_top" href="new_page_3.htm"><img border="0" id="img27" src="images/buttonD9.jpg" height="20" width="100" alt="搞笑图片" onmouseover="FP_swapImg(1,0,/*id*/'img27',/*url*/'images/buttonDA.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img27',/*url*/'images/buttonD9.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img27',/*url*/'images/buttonDB.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img27',/*url*/'images/buttonDA.jpg')" fp-style="fp-btn: Glow Capsule 1; fp-font; fp-proportional: 0; fp-orig: 0" fp-title="搞笑图片"></a><a target="http://www.pep.com.cn/gustd/index.htm" href="http://www.pep.com.cn/gustd/index.htm"><img border="0" id="img25" src="images/buttonD3.jpg" height="20" width="100" alt="故事屋" onmouseover="FP_swapImg(1,0,/*id*/'img25',/*url*/'images/buttonD4.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img25',/*url*/'images/buttonD3.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img25',/*url*/'images/buttonD5.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img25',/*url*/'images/buttonD4.jpg')" fp-style="fp-btn: Glow Capsule 3; fp-font; fp-proportional: 0; fp-orig: 0" fp-title="故事屋"></a><a href="new_page_4.htm"><img border="0" id="img28" src="images/buttonDC.jpg" height="20" width="100" alt="校园逸事" onmouseover="FP_swapImg(1,0,/*id*/'img28',/*url*/'images/buttonDD.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img28',/*url*/'images/buttonDC.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img28',/*url*/'images/buttonDE.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img28',/*url*/'images/buttonDD.jpg')" fp-style="fp-btn: Glow Capsule 2; fp-font; fp-proportional: 0; fp-orig: 0" fp-title="校园逸事"></a><a target="_top" href="new_page_5.htm"><img border="0" id="img29" src="images/buttonDF.jpg" height="20" width="100" alt="音乐盒" onmouseover="FP_swapImg(1,0,/*id*/'img29',/*url*/'images/buttonE0.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img29',/*url*/'images/buttonDF.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img29',/*url*/'images/buttonE1.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img29',/*url*/'images/buttonE0.jpg')" fp-style="fp-btn: Glow Capsule 4; fp-font; fp-proportional: 0; fp-orig: 0" fp-title="音乐盒"></a></td>
+				</tr>
+			</table>
+			</center></div>
+		</td>
+	</tr>
+</table>
+<table width="78%" border="0" id="table5">
+	<tr>
+		<td width="111%" style="font-size: 9pt">
+		<table cellSpacing="0" cellPadding="0" width="772" border="0" id="table6">
+			<tr>
+				<td width="81%" style="font-size: 9pt" colspan="3">
+				<p align="right">　</td>
+				<td width="19%" style="font-size: 9pt">
+				<p align="right">
+				<img src="images/20.gif" border="0" width="21" height="19">&nbsp;
+				<font face="楷体_GB2312">
+				<a target="_blank" style="text-decoration: none" href="mailto:linjianfeng1984@163.com?subject=联系站长">
+				给我留言</a></font></td>
+			</tr>
+			<tr>
+				<td width="20%" style="font-size: 9pt">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </td>
+				<td width="58%" style="font-size: 9pt">
+				<marquee id="marquee" onmouseover="marquee.stop()" onmouseout="marquee.start()" scrollAmount="4" scrollDelay="0" align="middle" bgcolor="#D8F5D8">☆欢迎大家来到我们的大家庭Welcome to our family!http://hxzx980102.51.net/☆</marquee></td>
+				<td width="3%" style="font-size: 9pt">　</td>
+				<td width="19%" style="font-size: 9pt">　</td>
+			</tr>
+		</table>
+		</td>
+		<td width="111%" style="font-size: 9pt">
+		　</td>
+		<td width="110%" style="font-size: 9pt">
+		　</td>
+	</tr>
+</table>
+<table height="100%" width="778" border="0" id="table7">
+	<tr>
+		<td vAlign="top" width="16%" height="337" style="font-size: 9pt" bordercolor="#D8F5D8">
+		<table cellSpacing="0" cellPadding="0" width="100%" border="0" id="table8">
+			<tr>
+				<td width="100%" style="font-size: 9pt">&nbsp;<strong><font face="华文彩云" color="#379bff" size="4"> 
+				&lt;最新作品&gt;</font></strong></td>
+			</tr>
+		</table>
+		<table height="113" cellSpacing="0" cellPadding="0" width="100%" border="0" id="table9" bordercolor="#008000">
+			<tr>
+				<td width="100%" background="file:///D:/缃戦〉鐗规晥/12.gif" height="113" style="font-size: 9pt" bordercolor="#008000">
+				&nbsp;　<a href="new_page_47.htm">时代的落伍者　</a><p>
+				&nbsp;&nbsp;&nbsp; <a href="new_page_48.htm">零思断绪&nbsp;</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+				<p>　　　　　　　　MORE&lt;&lt;</td>
+			</tr>
+		</table>
+		<table cellSpacing="0" cellPadding="0" width="100%" border="0" id="table13">
+			<tr>
+				<td width="100%" style="font-size: 9pt" height="42">&nbsp;<font size="2"><span style="TEXT-TRANSFORM: capitalize"><blink><font color="#FF00FF"><b><a href="mailto:linjianfeng1984@163.com?subject=投稿">请大家多多投作品</a></b></font></blink></span></font></td>
+			</tr>
+			<tr>
+				<td width="100%" background="file:///D:/缃戦〉鐗规晥/14.gif" height="25" style="font-size: 9pt"><font face="华文彩云" color="#00FF00">&nbsp;
+				<font size="4">《学习园地》</font></font></td>
+			</tr>
+			<tr>
+				<td width="100%" style="font-size: 9pt">　</td>
+			</tr>
+		</table>
+		<table height="51" cellSpacing="0" cellPadding="0" width="100%" border="0" id="table16">
+			<tr>
+				<td width="100%" height="51" style="font-size: 9pt"><font face="楷体_GB2312">
+		&nbsp;
+		<a title="www超链接" target="www.okqq.net" href="http://www.okqq.net">文学</a>
+				<a target="http://202.114.65.40/net25/" href="http://202.114.65.40/net25/">历史</a>
+		<a target="http://www.baidu.com/search/image_travel.html" href="http://www.baidu.com/search/image_travel.html">
+		地理</a></font><p><font face="楷体_GB2312">
+		&nbsp;
+		<a target="http://www.ieshu.com/asp/index.asp" href="http://www.ieshu.com/asp/index.asp">
+		美术</a>
+		<a target="http://www.chinaphotocenter.com/chinaphotopress" href="http://www.chinaphotocenter.com/chinaphotopress">
+		摄影</a>
+		<a target="http://www.ebiotrade.com" href="http://www.ebiotrade.com">生物</a></font></p>
+		<p><font face="楷体_GB2312">
+		&nbsp;
+		<a target="http://www.calligraphy-edu-china.org/index/index.htm" href="http://www.calligraphy-edu-china.org/index/index.htm">
+		书法</a>　<a target="http://www.iq888.com/test_home.htm" href="http://www.iq888.com/test_home">心理</a>　</font></p>
+		<p><font face="楷体_GB2312">&nbsp; <a href="new_page_26.htm">电脑学习</a>　</font></p>
+				<p>　</td>
+			</tr>
+		</table>
+		<table height="82" cellSpacing="0" cellPadding="0" width="100%" border="0" id="table19">
+			<tr>
+				<td width="100%" height="36" style="font-size: 9pt"><font face="华文彩云" color="#00FF00" size="4">&nbsp; 
+				《自我 测试》</font></td>
+			</tr>
+			<tr>
+				<td width="100%" height="46" style="font-size: 9pt">&nbsp;&nbsp;&nbsp; 
+				<a href="new_page_27.htm">爱情测试</a><p>&nbsp;<a href="new_page_29.htm">选择你最喜欢的女生</a></p>
+		<p>&nbsp;&nbsp;&nbsp;<a href="new_page_28.htm"> 运气测试</a></p>
+		<p>&nbsp;&nbsp;<a href="new_page_30.htm">&nbsp; 情感测试</a></p>
+		<p>&nbsp;<a href="javafile.htm">想知道你生日是星期&nbsp; 几吗？</a></p>
+				<p align="center"><font size="4" color="#3399FF" face="华文彩云">&nbsp;&nbsp;&nbsp;&nbsp;
+				<a target="http://www.qs163.com/test.asp?username=linjianfeng" href="http://www.qs163.com/test.asp?username=linjianfeng">More&lt;&lt;</a></font></td>
+			</tr>
+		</table>
+		<table cellSpacing="0" cellPadding="0" width="100%" border="0" id="table22">
+			<tr>
+				<td width="100%" style="font-size: 9pt">
+				<img border="0" src="images/12.gif" width="135" height="17"><p align="center">　</td>
+			</tr>
+		</table>
+		<p align="center">
+		<img border="0" src="images/0716.jpg" width="99" height="93"></td>
+		<td vAlign="top" width="4%" height="337" style="font-size: 9pt">
+		<p align="center"><b><font color="#3399ff" style="font-size: 9pt">|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+　</font></b></td>
+		<td vAlign="top" width="55%" height="329" style="font-size: 9pt">
+		<table cellSpacing="0" cellPadding="0" width="100%" border="0" id="table25" height="88">
+			<tr>
+				<td width="100%" style="font-size: 9pt">&nbsp;
+				<img border="0" src="images/00301.gif" width="120" height="50"><script language="JavaScript">
+<!-- 
+var caution = false
+function setCookie(name, value, expires, path, domain, secure) {
+var curCookie = name + "=" + escape(value) +
+((expires) ? "; expires=" + expires.toGMTString() : "") +
+((path) ? "; path=" + path : "") +
+((domain) ? "; domain=" + domain : "") +
+((secure) ? "; secure" : "")
+if (!caution || (name + "=" + escape(value)).length <= 4000)
+document.cookie = curCookie
+else
+if (confirm("Cookie exceeds 4KB and will be cut!"))
+document.cookie = curCookie
+}
+function getCookie(name) {
+var prefix = name + "="
+var cookieStartIndex = document.cookie.indexOf(prefix)
+if (cookieStartIndex == -1)
+return null
+var cookieEndIndex = document.cookie.indexOf(";", cookieStartIndex + prefix.length)
+if (cookieEndIndex == -1)
+cookieEndIndex = document.cookie.length
+return unescape(document.cookie.substring(cookieStartIndex + prefix.length, cookieEndIndex))
+}
+function deleteCookie(name, path, domain) {
+if (getCookie(name)) {
+document.cookie = name + "=" + 
+((path) ? "; path=" + path : "") +
+((domain) ? "; domain=" + domain : "") +
+"; expires=Thu, 01-Jan-70 00:00:01 GMT"
+}
+}
+function fixDate(date) {
+var base = new Date(0)
+var skew = base.getTime()
+if (skew > 0)
+date.setTime(date.getTime() - skew)
+}
+var now = new Date()
+fixDate(now)
+now.setTime(now.getTime() + 365 * 24 * 60 * 60 * 1000)
+var visits = getCookie("counter")
+if (!visits)
+visits = 1
+else
+visits = parseInt(visits) + 1
+setCookie("counter", visits, now)
+document.write("欢迎您第 " + visits + " 次来到本站点")
+// -->
+</script></td>
+			</tr>
+		</table>
+		<table cellSpacing="0" cellPadding="0" width="100%" border="0" id="table26">
+			<tr>
+				<td width="100%" style="font-size: 9pt">
+				<p align="center">　</p>
+				<p>　</td>
+			</tr>
+			<tr>
+				<td width="100%" style="font-size: 9pt" height="37">&nbsp;&nbsp;&nbsp;<div style="position: absolute; width: 420px; height: 359px; z-index: 3; left: 184px; top: 327px" id="layer3">
+　</div>
+				<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<a target="http://photo.163.com/openalbum.php?username=linjianfeng1984" href="http://photo.163.com/openalbum.php?username=linjianfeng1984"><img border="0" id="img34" src="images/button101.jpg" height="20" width="100" alt="校园风景" fp-style="fp-btn: Glow Capsule 3; fp-font; fp-orig: 0" fp-title="校园风景" onmouseover="FP_swapImg(1,0,/*id*/'img34',/*url*/'images/button102.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img34',/*url*/'images/button101.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img34',/*url*/'images/button103.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img34',/*url*/'images/button102.jpg')"></a><a target="http://photo.163.com/openalbum.php?username=hxzx980102" href="http://photo.163.com/openalbum.php?username=hxzx980102"><img border="0" id="img43" src="images/buttonF5.jpg" height="20" width="100" alt="我们的相册" onmouseover="FP_swapImg(1,0,/*id*/'img43',/*url*/'images/buttonF6.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img43',/*url*/'images/buttonF5.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img43',/*url*/'images/buttonF7.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img43',/*url*/'images/buttonF6.jpg')" fp-style="fp-btn: Glow Capsule 4; fp-font; fp-orig: 0" fp-title="我们的相册"></a></p>
+				<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<img border="0" src="images/back2.gif" width="283" height="9"></p>
+				<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="new_page_47.htm">
+			<img border="0" id="img44" src="images/buttonF8.jpg" height="20" width="100" alt="我们的作品" fp-style="fp-btn: Glow Capsule 9; fp-font; fp-orig: 0" fp-title="我们的作品" onmouseover="FP_swapImg(1,0,/*id*/'img44',/*url*/'images/buttonF9.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img44',/*url*/'images/buttonF8.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img44',/*url*/'images/buttonFA.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img44',/*url*/'images/buttonF9.jpg')"></a><a target="http://www.e3698.com/book/write.asp?username=hxzx980102" href="http://www.e3698.com/book/write.asp?username=hxzx980102"><img border="0" id="img45" src="images/buttonFB.jpg" height="20" width="100" alt="真情留言" onmouseover="FP_swapImg(1,0,/*id*/'img45',/*url*/'images/buttonFC.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img45',/*url*/'images/buttonFB.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img45',/*url*/'images/buttonFD.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img45',/*url*/'images/buttonFC.jpg')" fp-style="fp-btn: Glow Capsule 7; fp-font; fp-orig: 0" fp-title="真情留言"></a></p>
+			<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img border="0" src="images/13.gif" width="151" height="20"></p>
+				<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="http://979441.chat.yinsha.com">
+			<img border="0" id="img46" src="images/button2.jpg" height="20" width="100" alt="聊天室" onmouseover="FP_swapImg(1,0,/*id*/'img46',/*url*/'images/button3.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img46',/*url*/'images/button2.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img46',/*url*/'images/button4.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img46',/*url*/'images/button3.jpg')" fp-style="fp-btn: Glow Capsule 8; fp-font; fp-orig: 0" fp-title="聊天室"></a><a target="http://my.coolala.net/bbs.php?a=hexizhongxue980102" href="http://my.coolala.net/bbs.php?a=hexizhongxue980102"><img border="0" id="img47" src="images/button5.jpg" height="20" width="100" alt="bbs" onmouseover="FP_swapImg(1,0,/*id*/'img47',/*url*/'images/button6.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img47',/*url*/'images/button5.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img47',/*url*/'images/button7.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img47',/*url*/'images/button6.jpg')" fp-style="fp-btn: Glow Capsule 2; fp-font; fp-orig: 0" fp-title="bbs"></a></p>
+			<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<img border="0" src="images/10.gif" width="219" height="3"></p>
+				<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="new_page_11.htm">
+			<img border="0" id="img37" src="images/button117.jpg" height="20" width="100" alt="潮汕文化" onmouseover="FP_swapImg(1,0,/*id*/'img37',/*url*/'images/button118.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img37',/*url*/'images/button117.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img37',/*url*/'images/button119.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img37',/*url*/'images/button118.jpg')" fp-style="fp-btn: Glow Capsule 6; fp-font; fp-orig: 0" fp-title="潮汕文化"></a><a href="new_page_38.htm"><img border="0" id="img49" src="images/button14.jpg" height="20" width="100" alt="畅游潮汕" fp-style="fp-btn: Glow Capsule 3; fp-font; fp-orig: 0" fp-title="畅游潮汕" onmouseover="FP_swapImg(1,0,/*id*/'img49',/*url*/'images/button8.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img49',/*url*/'images/button14.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img49',/*url*/'images/button9.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img49',/*url*/'images/button8.jpg')"></a>&nbsp;</p>
+			<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<img border="0" src="images/menuorange.gif" width="257" height="20"></p>
+				<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				&nbsp;<a target="http://photo.163.com/openalbum.php?username=lynn19142" href="http://photo.163.com/openalbum.php?username=lynn19142"><img border="0" id="img50" src="images/button17.jpg" height="20" width="100" alt="潮汕风景" onmouseover="FP_swapImg(1,0,/*id*/'img50',/*url*/'images/button18.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img50',/*url*/'images/button17.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img50',/*url*/'images/button19.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img50',/*url*/'images/button18.jpg')" fp-style="fp-btn: Glow Capsule 1; fp-font" fp-title="潮汕风景"></a><a target="http://515164.com/Index.asp" href="http://515164.com/Index.asp"><img border="0" id="img42" src="images/buttonE.jpg" height="20" width="100" alt="河溪信息港" onmouseover="FP_swapImg(1,0,/*id*/'img42',/*url*/'images/buttonF.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img42',/*url*/'images/buttonE.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img42',/*url*/'images/button10.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img42',/*url*/'images/buttonF.jpg')" fp-style="fp-btn: Glow Capsule 7; fp-font; fp-orig: 0" fp-title="河溪信息港"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</p>
+				</td>
+			</tr>
+			<tr>
+				<td width="100%" style="font-size: 9pt">&nbsp;&nbsp; 
+		<table style="BORDER-LEFT-COLOR: #008080; BORDER-BOTTOM-COLOR: #008080; BORDER-TOP-STYLE: solid; BORDER-TOP-COLOR: #008080; BORDER-RIGHT-STYLE: solid; BORDER-LEFT-STYLE: solid; BORDER-RIGHT-COLOR: #008080; BORDER-BOTTOM-STYLE: solid" borderColor="#ffffff" borderColorDark="#ffffff" width="100%" borderColorLight="#ffffff" border="1" id="table61">
+			<tr>
+				<td width="100%" style="font-size: 9pt">
+				<table width="100%" border="0" id="table62">
+					<tr>
+						<td width="100%" style="font-size: 9pt">
+						<p align="center">
+						<font color="#ff0000" style="font-size: 9pt"><u>&nbsp;&nbsp; 建 站 宗 
+						旨:&nbsp;</u></font></td>
+					</tr>
+					<tr>
+						<td width="100%" bgColor="#e8e8e8" style="font-size: 9pt">
+						&nbsp;&nbsp;&nbsp;<font color="#800000" style="font-size: 9pt"> 
+						本站的宗旨在于为大家提供一个沟通的舞台,希望大家有空&quot;常回家看看&quot;,这将是你对家的最大支持!</font></td>
+					</tr>
+				</table>
+				</td>
+			</tr>
+		</table>
+				</td>
+			</tr>
+			</table>
+		<table cellSpacing="0" cellPadding="0" width="100%" border="0" id="table35">
+			<tr>
+				<td width="100%" style="font-size: 9pt">　</td>
+			</tr>
+			</table>
+		<p>&nbsp;&nbsp;<a target="http://www.cctv.com" href="http://www.cctv.com"><img border="0" src="images/cctv.gif" width="84" height="42"></a> 　 <a target="http://www.sina.com.cn" href="http://www.sina.com.cn"><img border="0" src="images/sina.gif" width="80" height="40"></a>&nbsp; 　<a target="http://www.tom.com" href="http://www.tom.com"><img border="0" src="images/tom.gif" width="80" height="40"></a>&nbsp; 　<a target="http://www.21cn.com" href="http://www.21cn.com"><img border="0" src="images/21cn.gif" width="80" height="40"></a></p>
+		<p>&nbsp;&nbsp;&nbsp;&nbsp;
+		<img border="0" src="images/10.gif" width="374" height="7"></p>
+		<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<font color="#D8F5D8">&nbsp;</font><font size="4" color="#3399FF" face="华文彩云"><a target="http://www.souou.com" href="http://www.souou.com">More</a>
+		</font><b><i><font color="#3399FF">&lt;&lt;</font> </i></b>&nbsp;<img border="0" src="images/02407.gif" width="34" height="33"></p>
+		<div style="position: absolute; width: 429px; height: 100px; z-index: 2; left: 183px; top: 891px" id="layer2">
+　</div>
+		<p>　　　　　　     您是第<script src="http://www.xcinfo.ha.cn/jsq/default.asp?User=linjianfeng&Length=6&x=15&y=20&Mode=002"></script>位访问我们的网站，谢谢您！</p></td>
+		<td vAlign="top" width="3%" height="337" style="font-size: 9pt">
+		<p align="center"><b><font color="#3399ff" style="font-size: 9pt">|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+		|<br>
+　</font></b></td>
+		<td vAlign="top" width="18%" height="337" style="font-size: 9pt">
+		<table cellSpacing="0" cellPadding="0" width="100%" border="0" id="table38">
+			<tr>
+				<td width="33%" style="font-size: 9pt">　</td>
+				<td width="33%" style="font-size: 9pt">　</td>
+				<td width="34%" style="font-size: 9pt">　</td>
+			</tr>
+		</table>
+		<table cellSpacing="0" cellPadding="0" width="97%" border="0" id="table39">
+			<tr>
+				<td width="100%" background="file:///D:/缃戦〉鐗规晥/13.gif" height="18" style="font-size: 9pt">
+				<p align="left">&nbsp; 公告</td>
+			</tr>
+			<tr>
+				<td width="100%" style="font-size: 9pt">
+				<table style="BORDER-LEFT-COLOR: #ff8951; BORDER-BOTTOM-COLOR: #ff8951; BORDER-TOP-STYLE: solid; BORDER-TOP-COLOR: #ff8951; BORDER-RIGHT-STYLE: solid; BORDER-LEFT-STYLE: solid; BORDER-RIGHT-COLOR: #ff8951; BORDER-BOTTOM-STYLE: solid" borderColor="#ffffff" cellSpacing="0" borderColorDark="#ffffff" cellPadding="0" width="100%" borderColorLight="#ffffff" border="1" id="table40">
+					<tr>
+						<td width="100%" style="font-size: 9pt">
+						<table width="100%" border="0" id="table41">
+							<tr>
+								<td width="100%" bgColor="#d8f5d8" style="font-size: 9pt">
+								<font color="#008000" style="font-size: 9pt">
+								<marquee id="marquee" onmouseover="marquee.stop()" style="COLOR: red" onmouseout="marquee.start()" scrollAmount="5" scrollDelay="300" direction="up" width="134" height="104" align="middle"><P style="MARGIN-TOP: 4px; MARGIN-BOTTOM: 4px" align=center><FONT color=#ff0000 size=4><B>欢迎大家的来到咱们的家</B></FONT></P><P style="MARGIN-TOP: 10px; MARGIN-BOTTOM: 10px" align=center>&nbsp;&nbsp;&nbsp; 欢迎大家来到咱们这个温馨的家!如今大家各奔各的路了,工作的工作,学习的学习,很多人都相隔很远,我们彼此间很多时候也都忘了联系或来往,都不知其他人现在长得怎么样了,过得怎么样.设这个网站的主要目的在于为大家提供一个沟通的舞台,希望大家有空"常回家看看",这将是你对家的最大支持!&nbsp;&nbsp;&nbsp; 　　　　I want to thank you for being a part of my life...I know I can count on you in difficult times. I know that I can share with you happy moments,and I also know that our friendship is based on mutual love.Your friendship is a very special gift,I will not be able to thank you enough for it...Thanks for filling my life with so much happiness...Remember that I can always here to listen to share your sorrow,and to celebrate your success.I hope that today and every day brings you love and happiness! </P></marquee></font></td>
+							</tr>
+						</table>
+						</td>
+					</tr>
+				</table>
+				</td>
+			</tr>
+		</table>
+		<table cellSpacing="0" cellPadding="0" width="100%" border="0" id="table42">
+			<tr>
+				<td width="100%" style="font-size: 9pt">&nbsp;<font color="#800080" style="font-size: 9pt">合作站点&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<img src="images/16.gif" border="0" width="20" height="14"></font></td>
+			</tr>
+		</table>
+		<table cellSpacing="0" cellPadding="0" width="100%" border="0" id="table43">
+			<tr>
+				<td width="33%" style="font-size: 9pt">
+				<table style="BORDER-LEFT-COLOR: #3399ff; BORDER-BOTTOM-COLOR: #3399ff; BORDER-TOP-STYLE: solid; BORDER-TOP-COLOR: #3399ff; BORDER-RIGHT-STYLE: solid; BORDER-LEFT-STYLE: solid; BORDER-RIGHT-COLOR: #3399ff; BORDER-BOTTOM-STYLE: solid" borderColor="#ffffff" borderColorDark="#ffffff" width="100%" borderColorLight="#ffffff" border="1" id="table57">
+					<tr>
+						<td width="100%" style="font-size: 9pt">
+						<p align="center">&nbsp;&nbsp;&nbsp;<br>
+						&nbsp;本站诚征合作站点。<br>
+						　</td>
+					</tr>
+				</table>
+				</td>
+			</tr>
+		</table>
+		<table cellSpacing="0" cellPadding="0" width="97%" border="0" id="table44">
+			<tr>
+				<td width="100%" style="font-size: 9pt">&nbsp;&nbsp;</td>
+			</tr>
+		</table>
+		<table cellSpacing="0" cellPadding="0" width="100%" border="0" id="table46" height="109">
+			<tr>
+				<td width="100%" style="font-size: 9pt">
+		<table id="table56" height="62" cellSpacing="0" cellPadding="0" width="140" bgColor="#ffcc66" border="1">
+			<tr>
+				<td style="FONT-SIZE: 9pt; LINE-HEIGHT: 150%; FONT-FAMILY: 宋体" width="136" height="47">
+				<div align="center">
+					<p style="MARGIN-TOP: 5px; MARGIN-BOTTOM: 5px">
+					<a style="COLOR: #000000; TEXT-DECORATION: none" href="http://www.baidu.com/index.php?tn=zouwenye" target="_blank">
+					<img height="36" alt="百度中文搜索引擎" src="images/bdlogo.gif" width="92" border="0"></a></div>
+				</td>
+			</tr>
+			<tr>
+				<form action="http://www.baidu.com/baidu" target="_blank">
+					<td style="FONT-SIZE: 9pt; LINE-HEIGHT: 150%; FONT-FAMILY: 宋体" vAlign="center" align="middle" width="138" height="15">
+					<div align="center">
+						<p style="MARGIN-TOP: 8px; MARGIN-BOTTOM: 8px">
+						<font style="FONT-SIZE: 12px">
+						<input id="word0" onblur="if (value ==''){value='请输入关键字'}" onmouseover="this.focus()" style="BORDER-RIGHT: #9f80bf 1px solid; BORDER-TOP: #9f80bf 1px solid; FONT-SIZE: 9pt; BORDER-LEFT: #9f80bf 1px solid; WIDTH: 88px; COLOR: #000000; BORDER-BOTTOM: #9f80bf 1px solid; HEIGHT: 18px; BACKGROUND-COLOR: #ffffff" onfocus="this.select()" onclick="if(this.value=='请输入关键字')this.value=''" size="10" value="请输入关键字" name="word0">
+						</font>
+						<input id="image0" type="image" height="11" width="30" src="images/go.gif" align="middle" border="0" name="image0">&nbsp;
+						<input id="tn0" style="BORDER-RIGHT: #9f80bf 1px solid; BORDER-TOP: #9f80bf 1px solid; FONT-SIZE: 9pt; BORDER-LEFT: #9f80bf 1px solid; COLOR: #000000; BORDER-BOTTOM: #9f80bf 1px solid; HEIGHT: 18px; BACKGROUND-COLOR: #ffffff" type="hidden" value="zouwenye" name="tn0">
+					</div>
+					</td>
+				</form>
+			</tr>
+		</table>
+				　</td>
+			</tr>
+		</table>
+		<p style="MARGIN-TOP: 8px; MARGIN-BOTTOM: 8px" align="center">
+		<img border="0" src="images/song_1.gif" width="76" height="65"><br>
+		<br>
+		<br>
+		<br>
+		<img border="0" src="images/song_2.gif" width="75" height="20"></p>
+		<p style="MARGIN-TOP: 8px; MARGIN-BOTTOM: 8px" align="center">
+		<br>
+		<a target="http://www.qs163.com/v2/music/?page=0&amp;username=lxp8722" href="http://www.qs163.com/v2/music/?page=0&username=lxp8722">
+		别说我的眼泪你无所谓</a><br>
+		<a target="http://www.qs163.com/v2/music/play.asp?id=572564" href="http://www.qs163.com/v2/music/play.asp?id=572564">
+		挥着翅膀的女孩</a><br>
+		<a target="http://www.qs163.com/v2/music/play.asp?id=572636" href="http://www.qs163.com/v2/music/play.asp?id=572636">
+		下一站天后</a><br>
+		<a target="http://www.qs163.com/v2/music/play.asp?id=572819" href="http://www.qs163.com/v2/music/play.asp?id=572819">
+		豆浆油条</a><br>
+		<a target="http://www.qs163.com/v2/music/play.asp?id=572422" href="http://www.qs163.com/v2/music/play.asp?id=572422">
+		两只蝴蝶</a><br>
+		<a target="http://www.qs163.com/v2/music/play.asp?id=572651" href="http://www.qs163.com/v2/music/play.asp?id=572651">
+		半糖主义</a><br>
+		<a target="http://www.qs163.com/v2/music/play.asp?id=572449" href="http://www.qs163.com/v2/music/play.asp?id=572449">
+		江南</a><br>
+		<a target="http://www.qs163.com/v2/music/play.asp?id=572621" href="http://www.qs163.com/v2/music/play.asp?id=572621">
+		痛快</a><br>
+		<a target="http://www.qs163.com/v2/music/play.asp?id=572815" href="http://www.qs163.com/v2/music/play.asp?id=572815">
+		告白</a></p>
+		<p><font face="宋体">&nbsp;&nbsp;&nbsp; </font>
+		<div style="position: absolute; width: 143px; height: 170px; z-index: 4; left: 641px; top: 784px" id="layer4">
+　</div>
+		<p style="margin-top: 4px; margin-bottom: 4px">
+		<font face="宋体" color="#000080">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</font><p style="margin-top: 4px; margin-bottom: 4px">
+		<font face="宋体" color="#000080">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </font><p style="margin-top: 4px; margin-bottom: 4px">
+		<font face="宋体" color="#000080">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+		</font><p style="margin-top: 4px; margin-bottom: 4px">
+		<font face="宋体" color="#000080">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </font><p style="margin-top: 4px; margin-bottom: 4px">
+		<font face="宋体" color="#000080">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="think.mht">
+		</a></font><p style="margin-top: 4px; margin-bottom: 4px">
+		<font face="宋体" color="#000080">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </font><p><font face="宋体" color="#000080">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		</font></td>
+	</tr>
+</table>
+<div style="position: absolute; width: 100px; height: 100px; z-index: 1" id="layer1">
+　</div>
+<table height="23" cellSpacing="0" cellPadding="0" width="778" border="0" id="table48">
+	<tr>
+		<td width="100%" height="23" style="font-size: 9pt">
+			<table border="0" width="100%" height="68" id="table58" bordercolor="#9F80BF">
+	<tr>
+		<td background="images/0517.jpg"><img border="0" src="images/00218.gif" width="60" height="50"><a href="mailto:linjianfeng1984@163.com?subject=联系站长">linjianfeng1984@163.com</a>联系站长/QQ:81090789</td>
+	</tr>
+</table>
+			</td>
+	</tr>
+</table>
+<p>
+			<img border="0" src="images/03310.gif" width="769" height="28"></p>
+<SCRIPT LANGUAGE="JavaScript">
+<!-- Begin
+colors = new Array('330099','00ff00','ff00ff');  //Clock face colors.
+sCol = 'ff00ff';  //seconds colour.
+mCol = '00ff00';  //minutes colour.
+hCol = '330099';  //hours colour.
+//Alter nothing below!
+H = 'Hours..';
+H = H.split('');
+H = H.reverse();
+M = 'Minutes..';
+M = M.split('');
+M = M.reverse();
+S = 'Seconds..';
+S = S.split('');
+S = S.reverse();
+dots = 12;
+var Ypos = 0,Xpos = 0,Ybase = 0,Xbase = 0;
+var ay = 0, ax = 0, Ay = 0, Ax = 0, by = 0, bx = 0, By = 0, Bx = 0, cy = 0, cx = 0, Cy = 0, Cx = 0, dy = 0, dx = 0, Dy = 0, Dx = 0;
+count = 0;
+count_a = 0;
+move = 1;
+ns = (document.layers)?1:0;
+viz = (document.layers)?'hide':'hidden';
+if (ns) {
+for (i = 0; i < dots; i++)
+document.write('<layer name=nface'+i+' top=0 left=0 bgcolor=#ffffff clip="0,0,3,3"></layer>');
+for (i = 0; i < S.length; i++)
+document.write('<layer name=nx'+i+' top=0 left=0 width=36 height=36><font face=Verdana size=2 color='+sCol+'><center>'+S[i]+'</center></font></layer>');
+for (i = 0; i < M.length; i++)
+document.write('<layer name=ny'+i+' top=0 left=0 width=36 height=36><font face=Verdana size=2 color='+mCol+'><center>'+M[i]+'</center></font></layer>');
+for (i = 0; i < H.length; i++)
+document.write('<layer name=nz'+i+' top=0 left=0 width=36 height=36><font face=Verdana size=2 color='+hCol+'><center>'+H[i]+'</center></font></layer>');
+}
+else{
+document.write('<div id="W" style="position:absolute;top:0px;left:0px"><div style="position:relative">');
+for (i = 0; i < dots; i++) {
+document.write('<div id="face" style="position:absolute;top:0px;left:0px;width:3px;height:3px;font-size:3px;background:#ffffff"></div>');
+}
+document.write('</div></div>');
+document.write('<div id="X" style="position:absolute;top:0px;left:0px"><div style="position:relative">');
+for (i = 0; i < S.length; i++) {
+document.write('<div id="x" style="position:absolute;width:36px;height:36px;font-family:Verdana;font-size:12px;color:'+sCol+';text-align:center;padding-top:10px">'+S[i]+'</div>');
+}
+document.write('</div></div>')
+document.write('<div id="Y" style="position:absolute;top:0px;left:0px"><div style="position:relative">');
+for (i = 0; i < M.length; i++) {
+document.write('<div id="y" style="position:absolute;width:36px;height:36px;font-family:Verdana;font-size:12px;color:'+mCol+';text-align:center;padding-top:10px">'+M[i]+'</div>');
+}
+document.write('</div></div>')
+document.write('<div id="Z" style="position:absolute;top:0px;left:0px"><div style="position:relative">');
+for (i = 0; i < H.length; i++) {
+document.write('<div id="z" style="position:absolute;width:36px;height:36px;font-family:Verdana;font-size:12px;color:'+hCol+';text-align:center;padding-top:10px">'+H[i]+'</div>');
+}
+document.write('</div></div>');
+}
+if (ns) {
+window.captureEvents(Event.MOUSEMOVE);
+function nsMouse(evnt) {
+Ypos = evnt.pageY + 100;
+Xpos = evnt.pageX + 100;
+}
+window.onMouseMove = nsMouse;
+}
+else{
+function ieMouse() {
+Ypos = event.y + 100;
+Xpos = event.x + 100;
+}
+document.onmousemove = ieMouse;
+}
+function clock() {
+time = new Date ();
+secs = time.getSeconds();
+sec = -1.57 + Math.PI * secs / 30;
+mins = time.getMinutes();
+min = -1.57 + Math.PI * mins / 30;
+hr = time.getHours();
+hrs = -1.575 + Math.PI * hr / 6 + Math.PI * parseInt(time.getMinutes()) / 360;
+Ybase = 15;
+Xbase = 15;
+if (ns) {
+document.layers["nx"+0].visibility = viz;
+document.layers["ny"+0].visibility = viz;
+document.layers["nz"+0].visibility = viz;
+for (i = 0; i < S.length; i++) {
+document.layers["nx"+i].top = ay - 12 + (i * Ybase) * Math.sin(sec);
+document.layers["nx"+i].left = ax - 12 + (i * Xbase) * Math.cos(sec);
+}
+for (i = 0; i < M.length; i++) {
+document.layers["ny"+i].top = by - 12 + (i * Ybase) * Math.sin(min);
+document.layers["ny"+i].left = bx - 12 + (i * Xbase) * Math.cos(min);
+}
+for (i = 0; i < H.length; i++) {
+document.layers["nz"+i].top = cy - 12 + (i * Ybase) * Math.sin(hrs);
+document.layers["nz"+i].left = cx - 12 + (i * Xbase) * Math.cos(hrs);
+}
+for (i = 0; i < dots; ++i) {
+document.layers["nface"+i].top = dy - 2 + (70 * Math.sin(-0.49+dots+i/1.9));
+document.layers["nface"+i].left = dx + 4 + (70 * Math.cos(-0.49+dots+i/1.9));
+   }
+}
+else {
+var scrll = document.body.scrollTop;
+W.style.pixelTop = scrll;
+X.style.pixelTop = scrll;
+Y.style.pixelTop = scrll;
+Z.style.pixelTop = scrll;
+x[0].style.visibility=viz;
+y[0].style.visibility = viz;
+z[0].style.visibility = viz;
+for (i = 0; i < S.length; i++) {
+x[i].style.pixelTop = ay - 12 + (i * Ybase) * Math.sin(sec);
+x[i].style.pixelLeft = ax - 12 + (i * Xbase) * Math.cos(sec);
+}
+for (i = 0; i < M.length; i++) {
+y[i].style.pixelTop = by - 12 + (i * Ybase) * Math.sin(min);
+y[i].style.pixelLeft = bx - 12 + (i * Xbase) * Math.cos(min);
+}
+for (i = 0; i < H.length; i++) {
+z[i].style.pixelTop = cy - 12 + (i * Ybase) * Math.sin(hrs);
+z[i].style.pixelLeft = cx - 12 + (i * Xbase) * Math.cos(hrs);
+}
+for (i = 0; i < dots; ++i) {
+face[i].style.pixelTop = dy + 6 + (70 * Math.sin(-0.49 + dots + i / 1.9));
+face[i].style.pixelLeft = dx + 4 + (70 * Math.cos(-0.49 + dots + i / 1.9));
+      }
+   }
+}
+function MouseFollow() {
+ay = Math.round(Ay += ((Ypos) - Ay) * 4 / 15);
+ax = Math.round(Ax += ((Xpos) - Ax) * 4 / 15);
+by = Math.round(By += (ay - By) * 4 / 15);
+bx = Math.round(Bx += (ax - Bx) * 4 / 15);
+cy = Math.round(Cy += (by - Cy) * 4 / 15);
+cx = Math.round(Cx += (bx - Cx) * 4 / 15);
+dy = Math.round(Dy += (cy - Dy) * 4 / 15);
+dx = Math.round(Dx += (cx - Dx) * 4 / 15);
+clock();
+setTimeout('MouseFollow()',10);
+}
+function colorstep() {
+count +=move;
+if (count >= dots) {count=0;count_a += move}
+if (count_a == colors.length) count_a = 0;
+if (ns) document.layers["nface"+count].bgColor = colors[count_a];
+else face[count].style.background = colors[count_a];
+setTimeout('colorstep()',100)
+}
+function StartAll() {
+MouseFollow();
+colorstep();
+}
+if (document.layers || document.all) window.onload = StartAll;
+//  End -->
+</script>
+</body>
+
+</html>
